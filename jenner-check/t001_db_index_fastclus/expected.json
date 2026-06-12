@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T08:19:18.978593Z",
+  "_captured_run_id": "r_019ebae94bfe79d39e4a8fedb44e321e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote have (87 rows, 5 columns).",
+    "NOTE: PROC FASTCLUS data=have maxclusters=4",
+    "NOTE: PROC FASTCLUS: 87 observations, 5 variables, 4 clusters using k-means",
+    "NOTE: PROC PRINT completed: 1 observations printed, 1 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

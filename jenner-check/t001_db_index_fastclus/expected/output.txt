@@ -1,0 +1,15 @@
+                                            Cluster Size Distribution (k=4)                                             
+
+                                                   The FREQ Procedure
+
+CLUSTER    Frequency    Percent
+--------------------------------
+1                 17     29.31
+2                 11     18.97
+3                 16     27.59
+4                 14     24.14
+                                Davies-Bouldin Index (k=4 clusters, FASTCLUS centroids)                                 
+
+DB_INDEX
+ 1.40222
+

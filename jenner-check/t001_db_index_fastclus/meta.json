@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_db_index_fastclus",
+  "source_file": "utl-how-to-calculate-davies-bouldin-index-for-k-means.sas",
+  "source_blob_sha": "05ddf969358e8c6a26cb814c5bbe1c22214ac141",
+  "source_commit": "0b50005c287cebf93d9402d96041142fe24152fc",
+  "tier": "real_data",
+  "notes": "Adapts the original 5-variable, 143-row dataset (cards4 inline) and the k=4 clustering objective. Replaces %utl_submit_r64(R) with PROC FASTCLUS (native SAS k-means) and a DATA step manual Davies-Bouldin index computation. Libname path removed; data stays in WORK."
+}
